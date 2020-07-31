@@ -1,6 +1,4 @@
 
-
-
 # WDP Team project
 
 
@@ -16,7 +14,7 @@ React;
 
 ## Demo
 
-The project demo can be found at the following link: xxxxx
+The project demo can be found at the following [link](https://affectionate-chandrasekhar-e4e135.netlify.app/#)
 
 ## Project Initiation
 
